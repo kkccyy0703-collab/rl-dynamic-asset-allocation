@@ -1,0 +1,7 @@
+Strategy,sharpe_ratio,cagr_pct,ann_vol_pct,mdd_pct,final_wealth_usd,median_wealth_usd,total_contrib_usd,goal_achievement_pct,goal_tracking_rmse_pct
+DCA (Equal-Weight),0.3516,8.48,24.61,-34.79,18956.98,16420.43,11664.82,48.7,87.58
+60/40 Portfolio,0.3471,6.43,14.77,-21.24,16448.21,15503.23,11664.82,37.3,72.95
+All-Weather (Risk Parity),0.3517,6.09,13.09,-18.65,16118.6,15380.44,11664.82,34.7,71.07
+Tactical Allocation (TAA),0.2753,6.06,15.69,-22.05,16416.0,14643.26,11664.82,32.0,74.65
+G-Learning (Proposed),0.5106,9.7,16.76,-21.29,15820.5,15778.66,11664.82,33.3,15.57
+G-Learning + GIRL (Proposed),0.5082,9.53,16.34,-20.76,16319.24,16346.39,11999.69,42.0,10.91
